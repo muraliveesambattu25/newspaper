@@ -1,0 +1,130 @@
+.article-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.article-not-found {
+  text-align: center;
+  color: #999;
+  padding: 60px 0;
+}
+
+.article-page__breadcrumb {
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.article-page__breadcrumb a {
+  color: #e63946;
+  text-decoration: none;
+}
+
+.article-page__breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.article-page__breadcrumb span {
+  color: #999;
+  margin: 0 4px;
+}
+
+.article-page__title {
+  font-size: 28px;
+  line-height: 1.4;
+  color: #1a1a2e;
+  margin: 0 0 16px;
+}
+
+.article-page__meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #888;
+  flex-wrap: wrap;
+}
+
+.article-page__author {
+  font-weight: 600;
+  color: #1d3557;
+}
+
+.article-page__breaking {
+  background: #e63946;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.article-page__image {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.article-page__content {
+  font-size: 16px;
+  line-height: 2;
+  color: #333;
+}
+
+.article-page__content p {
+  margin: 0 0 16px;
+}
+
+.article-page__related {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.article-page__related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.related-item {
+  text-decoration: none;
+  color: inherit;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+
+.related-item:hover {
+  box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.related-item img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.related-item h4 {
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+  color: #1a1a2e;
+}
+
+@media (max-width: 640px) {
+  .article-page__title {
+    font-size: 22px;
+  }
+
+  .article-page__related-grid {
+    grid-template-columns: 1fr;
+  }
+}
